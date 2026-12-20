@@ -1,0 +1,7 @@
+node_modules/
+**/android/app/google-services.json
+**/ios/**/GoogleService-Info.plist
+**/android/local.properties
+**/android/keystore.properties
+*.keystore
+!debug.keystore

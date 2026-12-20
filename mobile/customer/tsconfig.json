@@ -1,0 +1,6 @@
+{
+  "extends": "@react-native/typescript-config",
+  "compilerOptions": { "types": ["jest"] },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "__tests__/**/*.ts", "__tests__/**/*.tsx", "test/**/*.tsx", "index.js"],
+  "exclude": ["**/node_modules", "**/Pods"]
+}

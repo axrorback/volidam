@@ -1,0 +1,12 @@
+{
+  "name": "volidam-mobile",
+  "private": true,
+  "workspaces": ["shared", "customer", "courier"],
+  "scripts": {
+    "typecheck": "tsc -p shared --noEmit && tsc -p customer --noEmit && tsc -p courier --noEmit",
+    "test": "jest --config shared/jest.config.js && jest --config customer/jest.config.js && jest --config courier/jest.config.js",
+    "customer": "npm --workspace customer run start",
+    "courier": "npm --workspace courier run start"
+  },
+  "engines": { "node": ">= 22.11.0" }
+}
