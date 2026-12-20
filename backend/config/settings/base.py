@@ -319,7 +319,7 @@ CLICK_MERCHANT_USER_ID = env("CLICK_MERCHANT_USER_ID", default="")
 CLICK_SECRET_KEY = env("CLICK_SECRET_KEY", default="")
 CLICK_PAY_URL = env("CLICK_PAY_URL", default="https://my.click.uz/services/pay")
 CLICK_MERCHANT_API_URL = env("CLICK_MERCHANT_API_URL", default="https://api.click.uz/v2/merchant")
-CLICK_RETURN_URL = env("CLICK_RETURN_URL", default="volidam://payment/return")
+CLICK_RETURN_URL = env("CLICK_RETURN_URL", default="volidam://payment-return")
 
 # --------------------------------------------------------------------------
 # Firebase / push

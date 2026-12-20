@@ -36,3 +36,7 @@ mobile/ios/build/
 .DS_Store
 .idea/
 .vscode/
+
+# Docker secrets folder (firebase.json etc.)
+secrets/
+backups/
